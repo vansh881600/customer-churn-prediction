@@ -1,0 +1,20 @@
+# .gitignore
+# Ignore streamlit credentials
+.streamlit/credentials.toml
+**/ .streamlit/credentials.toml
+
+# Ignore large models and datasets
+*.pkl
+*.csv
+*.xlsx
+*.ipynb_checkpoints/
+
+# Ignore virtual environments
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
